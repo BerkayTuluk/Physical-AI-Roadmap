@@ -1,0 +1,3 @@
+Python öğrenmek keyifli. Python ile veri analizi yapılır!
+Veri, yapay zekanın temelidir. Yapay zeka ve robotik geleceğin alanı.
+Robotik projelerde Python, C++ ve veri birlikte kullanılır.
