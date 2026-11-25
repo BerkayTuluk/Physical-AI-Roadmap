@@ -82,3 +82,8 @@ def say(msg):
     print(msg)
 
 say("ölçüm alındı")     # iki kez yazdırmalı
+
+
+with open("data.txt", "w", encoding="utf-8") as f:
+    f.write("22.5")
+f.write("23.0")
