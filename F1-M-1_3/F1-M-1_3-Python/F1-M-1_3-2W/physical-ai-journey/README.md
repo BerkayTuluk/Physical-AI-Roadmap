@@ -64,7 +64,7 @@ contact bounce.
 ![Button and LED circuit](docs/images/button_led_wokwi.png)
 
 - Code: [`firmware/button_toggle.py`](firmware/button_toggle.py)
-- Simulation: WOKWI_LINK
+- Simulation: [Open in Wokwi](https://wokwi.com/projects/482026221300209665)
 
 ### LED resistor
 

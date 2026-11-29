@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Generated data
+data/
+
+# Python virtual environment
+.venv/
+
+# IDE settings
+.idea/
