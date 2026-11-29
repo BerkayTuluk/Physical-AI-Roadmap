@@ -33,7 +33,9 @@ print(R)
 
 R_DT = np.linalg.det(R)
 print("45 Derecenin determinantı")
-print(R_DT)import  numpy as np
+print(R_DT)
+
+import  numpy as np
 
 A = np.array([[1, 2], [0, 1]])
 B = np.array([[0, 1], [1, 0]])
