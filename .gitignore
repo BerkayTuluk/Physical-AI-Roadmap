@@ -9,3 +9,6 @@ data/
 
 # IDE settings
 .idea/
+
+# Python cache
+__pycache__/
