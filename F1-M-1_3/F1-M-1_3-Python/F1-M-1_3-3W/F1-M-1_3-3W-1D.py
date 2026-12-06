@@ -18,7 +18,7 @@ a.last_value = 0
 print(a.last_value, b.last_value)
 
 class Motor:
-    def __init__(self, name, pin, max_rpm):
+    def __init__(self, name : str, pin : int, max_rpm : int) -> None:
         self.name = name
         self.pin = pin
         self.max_rpm = max_rpm
@@ -69,13 +69,13 @@ print(Counter.total, a.total, b.total)
 
 
 class Motor2:
-    def __init__(self, name, pin, max_rpm):
+    def __init__(self, name : str, pin : int, max_rpm : int) -> None:
         self.name = name
         self.pin = pin
         self.max_rpm = max_rpm
         self.current_rpm = 0
 
-    def set_speed(self, rpm):
+    def set_speed(self, rpm : int) -> None:
         self.current_rpm = min(rpm, self.max_rpm)
 
     def stop(self):
