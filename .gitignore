@@ -12,3 +12,5 @@ data/
 
 # Python cache
 __pycache__/
+
+*.bin
