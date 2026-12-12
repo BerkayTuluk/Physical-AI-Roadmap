@@ -73,6 +73,10 @@ Thonny, and blinking an LED.
 
 <!-- Video: edit this file on github.com and drag the mp4 here (max 10 MB). -->
 
+https://github.com/user-attachments/assets/c8738dbd-95ae-4017-94b1-b43b7b1da6b0
+
+
+
 | Part | ESP32 pin |
 |---|---|
 | LED + 220 Ω resistor | GPIO 18 |
