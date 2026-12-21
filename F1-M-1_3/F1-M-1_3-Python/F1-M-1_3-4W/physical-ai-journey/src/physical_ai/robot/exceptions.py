@@ -8,6 +8,7 @@ class SensorDisconnectedError(SensorError):
 
 class ReadingOutOfRangeError(SensorError):
     """The sensor reading is outside the expected range."""
+
     def __init__(self, sensor: str, value: float, low: float, high: float) -> None:
         self.sensor = sensor
         self.value = value

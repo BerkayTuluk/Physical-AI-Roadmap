@@ -1,15 +1,11 @@
 import pytest
+
 from physical_ai.robot.motors import ServoMotor
+
 
 @pytest.mark.parametrize(
     "requested_speed, expected_rpm",
-    [
-        (1500, 1500),
-        (5000, 3000),
-        (-200, 0),
-        (0, 0),
-        (3000, 3000)
-    ],
+    [(1500, 1500), (5000, 3000), (-200, 0), (0, 0), (3000, 3000)],
     ids=[
         "normal_speed",
         "above_max_rpm",
@@ -39,7 +35,7 @@ def test_motor_speed_limits(left_motor, requested_speed, expected_rpm):
         "negative_angle",
         "minimum_angle",
         "maximum_angle",
-    ]
+    ],
 )
 def test_servo_angle_clamping(requested_angle, expected_angle):
     servo = ServoMotor("gripper", 13, 60)

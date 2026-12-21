@@ -1,5 +1,6 @@
 from .motors import Motor
 
+
 class Robot:
     def __init__(self, name, left, right):
         self.name = name
@@ -27,6 +28,7 @@ class Robot:
 
     def __repr__(self):
         return f"{type(self).__name__}(name={self.name!r}, sensors={len(self.sensors)})"
+
 
 if __name__ == "__main__":
     left = Motor("left", 25, 3000)

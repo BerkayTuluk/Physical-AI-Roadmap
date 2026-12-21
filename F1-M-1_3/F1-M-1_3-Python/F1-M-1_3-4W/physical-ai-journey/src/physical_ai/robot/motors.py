@@ -12,7 +12,10 @@ class Motor:
         self.current_rpm = 0
 
     def __repr__(self):
-        return f"{type(self).__name__}(name={self.name!r}, pin={self.pin}, max_rpm={self.max_rpm})"
+        return (
+            f"{type(self).__name__}(name={self.name!r}, "
+            f"pin={self.pin}, max_rpm={self.max_rpm})"
+        )
 
 
 class ServoMotor(Motor):
@@ -23,6 +26,7 @@ class ServoMotor(Motor):
     def set_angle(self, degrees):
         self.angle = max(0, min(degrees, 180))
         return self.angle
+
 
 if __name__ == "__main__":
     motor = Motor("left", 25, 3000)

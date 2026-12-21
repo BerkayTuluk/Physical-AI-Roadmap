@@ -1,8 +1,9 @@
+import time
 from dataclasses import dataclass, field
 from datetime import datetime
-import time
+
 from .exceptions import ReadingOutOfRangeError, SensorDisconnectedError
-from .sensors import Sensor, FaultyTemperatureSensor
+from .sensors import FaultyTemperatureSensor, Sensor
 
 
 @dataclass(frozen=True)
@@ -32,10 +33,15 @@ if __name__ == "__main__":
     reading2 = SensorReading(sensor="Temperature", value=26.0, unit="°C")
     print(reading2)
     time.sleep(1)  # Simulate a delay
-    #reading3 = SensorReading(sensor="Temperature", value=27.0, unit="°C")
-    #reading3.value = 28.0  # This will raise an error because the dataclass is frozen
-    #print(reading3)
-    faulty_sensor = FaultyTemperatureSensor("FaultyTemp", 36, disconnection_probability=0.2, implausible_value_probability=0.2)
+    # reading3 = SensorReading(sensor="Temperature", value=27.0, unit="°C")
+    # reading3.value = 28.0  # This will raise an error because the dataclass is frozen
+    # print(reading3)
+    faulty_sensor = FaultyTemperatureSensor(
+        "FaultyTemp",
+        36,
+        disconnection_probability=0.2,
+        implausible_value_probability=0.2,
+    )
     for _ in range(20):
         try:
             reading = read_sensor(faulty_sensor, low=-40, high=125)

@@ -1,5 +1,7 @@
 import pytest
-from physical_ai.robot import Robot, Motor
+
+from physical_ai.robot import Motor, Robot
+
 
 @pytest.fixture
 def left_motor():

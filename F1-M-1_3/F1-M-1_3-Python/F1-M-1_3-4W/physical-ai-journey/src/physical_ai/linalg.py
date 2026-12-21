@@ -1,5 +1,6 @@
 Matris = list[list[float]]
 
+
 def shape(m: Matris) -> tuple[int, int]:
     """Return the shape of a matrix as a tuple (rows, columns)."""
     if not m:
@@ -12,7 +13,9 @@ def matmul(A: Matris, B: Matris) -> Matris:
     rows_B, cols_B = shape(B)
 
     if cols_A != rows_B:
-        raise ValueError(f"{rows_A}x{cols_A} and {rows_B}x{cols_B} matrices cannot be multiplied.")
+        raise ValueError(
+            f"{rows_A}x{cols_A} and {rows_B}x{cols_B} matrices cannot be multiplied."
+        )
 
     result = [[0.0 for _ in range(cols_B)] for _ in range(rows_A)]
 
@@ -31,7 +34,7 @@ def print_matrix(M: Matris, text: str) -> Matris:
     return M
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     A = [[1, 2], [3, 4]]
     B = [[5, 6], [7, 8]]
     result = matmul(A, B)
