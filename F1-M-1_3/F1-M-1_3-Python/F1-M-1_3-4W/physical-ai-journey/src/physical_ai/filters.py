@@ -21,3 +21,30 @@ def apply_ema(measurements, alpha):
         filtered_values.append(filtered_value)
 
     return np.array(filtered_values)
+
+
+def moving_average(values, k):
+    """
+    Son k değerin ortalamasını alan basit hareketli ortalama.
+
+    Hafta 2'deki plot_log.py'den taşındı.
+
+    Args:
+        values: Ölçüm değerlerinden oluşan bir liste.
+        k: Pencere genişliği (kaç değerin ortalaması alınacağı), en az 1.
+
+    Returns:
+        Ortalamalardan oluşan bir liste. Uzunluğu len(values) - k + 1'dir,
+        yani girişten k - 1 eleman kısadır.
+
+    Raises:
+        ValueError: k 1'den küçükse.
+    """
+    if k < 1:
+        raise ValueError("k must be at least 1.")
+
+    result = []
+    for i in range(k - 1, len(values)):
+        window = values[i - k + 1 : i + 1]
+        result.append(sum(window) / k)
+    return result
